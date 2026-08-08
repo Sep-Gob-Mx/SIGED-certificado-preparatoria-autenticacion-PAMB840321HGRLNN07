@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-PAMB840321HGRLNN07
+PAMB840321HGRLNN07
